@@ -1,0 +1,22 @@
+{
+  "featureGraphic": {
+    "headline": "Smart workflows<br><em>made simple</em>",
+    "subline": "Fast, reliable daily operations — all in one app."
+  },
+  "phone": [
+    {
+      "headline": "Everything under<br><em>control</em>",
+      "subline": "Real-time overview of your key metrics and daily activity."
+    },
+    {
+      "headline": "Live insights<br><em>at a glance</em>",
+      "subline": "Track performance, trends, and totals effortlessly."
+    }
+  ],
+  "tablet": [
+    {
+      "headline": "Built for<br><em>big screens</em>",
+      "subline": "Full dashboard and reporting tailored for tablet displays."
+    }
+  ]
+}
